@@ -1,0 +1,15 @@
+streamlit
+whoosh
+pymupdf
+jamo
+requests
+beautifulsoup4
+tqdm
+matplotlib
+reportlab
+nltk
+python-pptx
+pandas
+openpyxl
+Pillow
+pytesseract
